@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-mcp",
+  "title": "SEC EDGAR Public Company Filings Feed (MCP)",
+  "description": "Fetch official public U.S. SEC EDGAR filings (10-K, 10-Q, 8-K, S-1, DEF 14A) by stock ticker or CIK into clean non-PII JSON for FinTech teams, B2B researchers, and AI agents (MCP-ready).",
+  "version": "0.1",
+  "permissions": "LIMITED_PERMISSIONS",
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "readme": "../README.md",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR Filings Output",
+  "description": "Clean, non-PII public U.S. SEC EDGAR company filings.",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Extracted SEC Filings",
+      "description": "Dataset items containing normalized SEC EDGAR filing records.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

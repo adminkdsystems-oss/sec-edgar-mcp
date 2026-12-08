@@ -1,0 +1,45 @@
+{
+  "title": "SEC EDGAR Public Company Filings Input",
+  "description": "Fetch public U.S. SEC EDGAR filings by stock ticker (e.g. AAPL, MSFT, NVDA) or 10-digit CIK.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "ticker": {
+      "title": "Stock Ticker (e.g. AAPL, MSFT, NVDA)",
+      "type": "string",
+      "nullable": true,
+      "description": "Public U.S. stock ticker symbol.",
+      "editor": "textfield",
+      "default": "AAPL",
+      "prefill": "AAPL"
+    },
+    "cik": {
+      "title": "SEC CIK (Optional)",
+      "type": "string",
+      "nullable": true,
+      "description": "Optional SEC Central Index Key (e.g. 0000320193). Overrides ticker if provided.",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "formTypes": {
+      "title": "SEC Form Types",
+      "type": "array",
+      "nullable": true,
+      "description": "Filter by SEC form types (e.g. 10-K, 10-Q, 8-K). Leave empty for all forms.",
+      "editor": "stringList",
+      "default": ["10-K", "10-Q", "8-K"],
+      "prefill": ["10-K", "10-Q", "8-K"]
+    },
+    "maxItems": {
+      "title": "Max Filings",
+      "type": "integer",
+      "description": "Maximum number of SEC filings to return (1-500). Note: Free-plan trial runs on Apify return up to 25 filings per run; paid plans unlock up to 500 filings per run.",
+      "editor": "number",
+      "default": 25,
+      "prefill": 25,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

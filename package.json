@@ -1,0 +1,39 @@
+{
+  "name": "sec-edgar-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "KD Systems (adminkdsystems-oss)",
+  "homepage": "https://github.com/adminkdsystems-oss/sec-edgar-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adminkdsystems-oss/sec-edgar-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adminkdsystems-oss/sec-edgar-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "apify",
+    "apify-actor",
+    "mcp",
+    "model-context-protocol",
+    "sec-edgar",
+    "sec-filings",
+    "10-k",
+    "10-q",
+    "8-k",
+    "fintech",
+    "ai-agents"
+  ],
+  "description": "SEC EDGAR Public Company Filings Feed (MCP-ready, Green-Zone public data).",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/smoke.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}
